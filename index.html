@@ -16,6 +16,17 @@
     }
   </script>
   <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Editorial collection — uses the portfolio's existing design tokens. */
+    #articles { scroll-margin-top: 112px; }
+    .editorial-series { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:32px 64px; align-items:start; padding:16px 16px 40px; margin-bottom:32px; border-bottom:1px solid var(--text); }
+    .editorial-series .series-label { display:block; font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 16px; }
+    .editorial-series h3 { margin:0; max-width:620px; font-size:clamp(32px,3.8vw,52px); line-height:1.08; letter-spacing:-.05em; font-weight:500; }
+    .editorial-series .series-copy { margin:0 0 24px; max-width:480px; font-size:18px; line-height:1.6; }
+    .editorial-series .series-link { display:inline-block; font-size:16px; text-decoration:underline; text-underline-offset:5px; text-decoration-color:var(--accent); text-decoration-thickness:2px; }
+    .editorial-series .series-link:focus-visible { outline:2px solid var(--text); outline-offset:5px; }
+    @media (max-width:820px) { .editorial-series { grid-template-columns:1fr; gap:24px; padding:8px 0 32px; } }
+  </style>
 </head>
 <body class="site-body font-sans text-[#111111]">
   <div id="loader" class="loader-screen"><div class="loader-core"></div><span>Loading</span></div>
@@ -26,6 +37,7 @@
       <a href="index.html" class="logo magnetic">Josefina's UX/UI Portfolio</a>
       <nav class="desktop-nav" aria-label="Primary">
         <a href="#projects" class="magnetic">Work</a>
+        <a href="#articles" class="magnetic">Articles</a>
         <a href="#about" class="magnetic">About</a>
         <a href="#footer" class="magnetic">Contact</a>
       </nav>
@@ -35,7 +47,7 @@
       </div>
     </div>
   </header>
-  <div id="mobileMenu" class="mobile-menu hidden" role="dialog" aria-modal="true"><div class="mobile-menu-panel"><a href="#projects" class="mobile-link">Work</a><a href="#about" class="mobile-link">About</a><a href="#footer" class="mobile-link">Contact</a><a href="project.html" class="mobile-link">Project</a></div></div>
+  <div id="mobileMenu" class="mobile-menu hidden" role="dialog" aria-modal="true"><div class="mobile-menu-panel"><a href="#projects" class="mobile-link">Work</a><a href="#articles" class="mobile-link">Articles</a><a href="#about" class="mobile-link">About</a><a href="#footer" class="mobile-link">Contact</a><a href="project.html" class="mobile-link">Project</a></div></div>
   <main id="main" class="page-wrap home-page">
     <section class="hero-section reveal-section"><h1>I’m Josefina, a UX/UI designer. This is my portfolio.</h1><p><img src="kiwi.png" alt="Hi!" width="515" loading="lazy" /></p></section>
     <section id="projects" class="section-block reveal-section">
@@ -47,8 +59,18 @@
         <a href="works.html"><button class="plus-button magnetic" aria-label="Open more projects">+</button></a>
       </div>
     </section>
-    <section class="section-block reveal-section">
+    <section id="articles" class="section-block reveal-section">
       <div class="section-head"><h2>Some posts I’ve written.</h2><div class="rule"></div></div>
+      <article class="editorial-series" lang="es" aria-labelledby="series-title">
+        <div>
+          <span class="series-label">Colección de artículos</span>
+          <h3 id="series-title">Humanos en tiempos de máquinas pensantes</h3>
+        </div>
+        <div>
+          <p class="series-copy">Reflexiones sobre la inteligencia artificial, la naturaleza humana y la transformación de nuestros oficios.</p>
+          <a class="series-link" href="01-del-cajero-automatico-a-chatgpt.html">01. Del cajero automático a ChatGPT <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
       <div class="posts-grid">
         <article class="post-card"><h3>El ROI en UX</h3><p>12.Jan.2022</p><a href="https://digitalwolves.medium.com/el-roi-en-ux-ada91222eff9" target="_blank">See Now ↗</a></article>
         <article class="post-card"><h3>Usabilidad estética</h3><p>16.Mar.2022</p><a href="https://digitalwolves.medium.com/usabilidad-est%C3%A9tica-o-la-priorizaci%C3%B3n-de-lo-est%C3%A9tico-frente-a-lo-funcional-c10bee01c35f" target="_blank">See Now ↗</a></article>
