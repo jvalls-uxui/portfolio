@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="¿Qué sucede cuando las máquinas asumen el trabajo intelectual y los humanos se convierten en sus ejecutores? Duodécimo ensayo de la colección Humanos en tiempos de máquinas pensantes, de Josefina Valls.">
+<title>Pensantes y operarios — Josefina Valls</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="articles.css">
+<link rel="canonical" href="https://jvalls-uxui.github.io/portfolio/12-pensantes-y-operarios.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Josefina's UX/UI Portfolio">
+<meta property="og:title" content="Pensantes y operarios — Josefina Valls">
+<meta property="og:description" content="¿Qué sucede cuando las máquinas asumen el trabajo intelectual y los humanos se convierten en sus ejecutores?">
+<meta property="og:url" content="https://jvalls-uxui.github.io/portfolio/12-pensantes-y-operarios.html">
+<meta property="og:image" content="https://jvalls-uxui.github.io/portfolio/12-cabecera-pensantes-y-operarios.webp">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta property="og:image:alt" content="Ilustración editorial en marfil, carbón y burdeos: un robot dibuja un plano de formas geométricas y una mujer construye las piezas correspondientes en una mesa de trabajo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Josefina Valls">
+<script src="navegacion-articulos.js" defer></script>
+<style>
+/* Las tablas del artículo 12 conservan la tipografía y los colores del portfolio. */
+.essay-content .essay-table-wrap { max-width: 100%; overflow-x: auto; margin: 1.5rem 0; }
+.essay-content .essay-comparison { width: 100%; border-collapse: collapse; table-layout: fixed; font: inherit; color: inherit; }
+.essay-content .essay-comparison th, .essay-content .essay-comparison td { padding: .8rem; border: 1px solid #888; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.essay-content .essay-comparison thead th { background: rgba(128,128,128,.12); }
+.essay-content .essay-comparison tbody th { font-weight: 500; }
+.essay-content .essay-table-wrap:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 480px) { .essay-content .essay-comparison th, .essay-content .essay-comparison td { padding: .6rem; } }
+</style>
+</head>
+<body class="site-body article-page">
+<a class="sr-only skip-link" href="#main">Saltar al contenido</a>
+<header id="siteHeader" class="site-header" lang="en">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Josefina's UX/UI Portfolio</a>
+    <nav class="desktop-nav" aria-label="Primary"><a href="index.html#projects">Work</a><a href="index.html#articles">Articles</a><a href="index.html#about">About</a><a href="#footer">Contact</a></nav>
+    <div class="header-actions">
+      <button type="button" class="theme-toggle" id="articleTheme" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg></button>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav id="mobileMenu" class="mobile-menu" aria-label="Mobile navigation" lang="en" hidden>
+  <div class="mobile-menu-panel"><a href="index.html#projects" class="mobile-link">Work</a><a href="index.html#articles" class="mobile-link">Articles</a><a href="index.html#about" class="mobile-link">About</a><a href="#footer" class="mobile-link">Contact</a><a href="index.html" class="mobile-link">Home</a></div>
+</nav>
+<main id="main" class="page-wrap article-layout">
+  <a class="article-back" href="index.html#articles"><span aria-hidden="true">←</span> Volver al portfolio</a>
+  <article class="essay" aria-labelledby="essay-title">
+    <header class="essay-header">
+      <p class="essay-series"><span class="essay-number">12</span> Humanos en tiempos de máquinas pensantes</p>
+      <h1 id="essay-title">Pensantes y operarios</h1>
+      <p class="essay-subtitle">¿Qué sucede cuando las máquinas asumen el trabajo intelectual y los humanos se convierten en sus ejecutores?</p>
+      <div class="essay-meta"><strong>Josefina Valls</strong><span>Ensayo</span><time datetime="2026-12">Diciembre de 2026</time><span>Lectura: 27 min aprox.</span></div>
+    </header>
+<figure class="essay-hero-figure">
+  <img src="12-cabecera-pensantes-y-operarios.webp" width="1672" height="941" alt="Ilustración editorial en marfil, carbón y burdeos: un robot dibuja un plano de formas geométricas y una mujer construye las piezas correspondientes en una mesa de trabajo." loading="eager" decoding="async">
+</figure>
+<div class="essay-content"><p class="essay-lead">Imaginemos a dos programadores que utilizan inteligencia artificial para desarrollar una aplicación informática.</p>
+<p>El primero pide a la máquina que genere parte del código. Examina el resultado, identifica posibles errores, comprueba que la solución se ajusta a la arquitectura del proyecto y realiza las modificaciones que considera necesarias.</p>
+<p>El segundo pide a la máquina que genere el código, lo copia y lo ejecuta. Cuando aparece un error, copia el mensaje que le proporciona el sistema y se lo devuelve a la inteligencia artificial para que lo resuelva. Repite este procedimiento hasta conseguir que la aplicación funcione.</p>
+<p>Ambos pueden haber desarrollado una aplicación que, desde la perspectiva del usuario, ofrece funcionalidades equivalentes. Ambos han utilizado las mismas herramientas y quizá hayan invertido un tiempo semejante en completar el proyecto.</p>
+<p>Sin embargo, la relación que mantienen con la actividad que realizan es diferente.</p>
+<p>El primero ha delegado parte de la ejecución de su trabajo, pero conserva el conocimiento necesario para comprenderlo y evaluarlo. El segundo ha delegado tanto la ejecución como buena parte del razonamiento que permite resolver los problemas que aparecen durante esa ejecución.</p>
+<p>Cabe preguntarse si ambos están ejerciendo el mismo oficio o si, bajo una misma denominación profesional, comienzan a aparecer dos formas distintas de participación en el trabajo intelectual.</p>
+<p>En el artículo anterior, «<a href="11-delegar-lo-que-no-comprendemos.html">Delegar lo que no comprendemos</a>», reflexionábamos sobre los riesgos que supone confiar decisiones a sistemas cuyas acciones no estamos capacitados para evaluar.</p>
+<p>Pero ¿qué sucede cuando esta forma de delegación deja de ser una práctica ocasional y se convierte en nuestra manera habitual de trabajar?</p>
+<h2 id="una-antigua-división-del-trabajo">Una antigua división del trabajo</h2>
+<p>La separación entre quienes conciben un trabajo y quienes lo ejecutan no es una consecuencia de la inteligencia artificial.</p>
+<p>En 1911, Frederick Winslow Taylor publicó <em>The Principles of Scientific Management</em>, una obra que sistematizaba una forma de organizar el trabajo industrial basada en el estudio de los procedimientos, la distribución de responsabilidades y la búsqueda de una mayor eficiencia productiva. <a class="essay-citation" id="cite-1" href="#ref-1" aria-label="Referencia 1">[1]</a></p>
+<p>Entre sus propuestas se encontraba el traslado de buena parte de la planificación del trabajo, que antes realizaban los propios trabajadores a partir de su experiencia, hacia quienes se encargaban de dirigir y organizar la producción.</p>
+<p>La concepción del procedimiento y su ejecución podían convertirse así en actividades realizadas por personas diferentes.</p>
+<p>Décadas después, en 1974, Harry Braverman retomó esta cuestión en <em>Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century</em>. Desde una perspectiva crítica de la organización capitalista del trabajo, analizó cómo determinados métodos de gestión podían separar el conocimiento del proceso productivo de quienes lo ejecutaban. La división del trabajo no solo permitía buscar una mayor productividad, sino también trasladar el control sobre los procedimientos desde los trabajadores hacia la dirección de las organizaciones. <a class="essay-citation" id="cite-2" href="#ref-2" aria-label="Referencia 2">[2]</a></p>
+<p>Braverman introdujo, además, un matiz especialmente relevante para nuestra reflexión. La separación entre concepción y ejecución no se limita a la división entre trabajo manual e intelectual. También puede producirse dentro del propio trabajo intelectual, cuando unas personas elaboran los procedimientos y otras se encargan de aplicarlos.</p>
+<p>La industrialización también generó nuevas profesiones, especializaciones y formas de conocimiento técnico. La separación entre concepción y ejecución no equivale, por tanto, a una ausencia de conocimientos o capacidad intelectual por parte de los trabajadores manuales.</p>
+<p>Lo que cambió, en numerosos contextos, fue la distribución del conocimiento, de la capacidad de decisión y del control sobre el proceso productivo.</p>
+<p>Más de un siglo después de la publicación de la obra de Taylor, la inteligencia artificial introduce la posibilidad de trasladar parte de las funciones de concepción y planificación a sistemas automatizados.</p>
+<p>¿Qué sucede cuando un sistema puede asumir funciones que hasta ahora atribuíamos a quienes elaboraban las soluciones, mientras los seres humanos se encargan de ponerlas en práctica?</p>
+<h2 id="pensantes-y-operarios-1">Pensantes y operarios</h2>
+<p>Habitualmente, cuando reflexionamos sobre la relación entre los seres humanos y las máquinas, establecemos una primera distinción basada en la naturaleza de quienes participan en ella: de un lado, los humanos; del otro, las máquinas.</p>
+<p>Sin embargo, la incorporación de sistemas capaces de analizar información, seleccionar alternativas y generar soluciones nos permite introducir otra distinción, basada en las funciones que cada uno desempeña.</p>
+<p>Utilizaremos el término <em>pensante</em> para designar a quien participa en la formulación de un problema, la elaboración de una solución, la interpretación de la información, el establecimiento de criterios o la selección entre diferentes alternativas.</p>
+<p>Utilizaremos el término <em>operario</em> para designar a quien ejecuta acciones o procedimientos definidos por otro agente.</p>
+<p>En el caso de las máquinas, el término «pensante» se emplea exclusivamente en un sentido funcional. No presupone la existencia de conciencia, intencionalidad o procesos mentales equivalentes a los humanos.</p>
+<p>Tampoco estamos clasificando a las personas en función de su inteligencia, sino describiendo el papel que desempeñan dentro de una actividad concreta.</p>
+<p>Desde esta perspectiva, podríamos identificar cuatro configuraciones posibles.</p>
+<div class="essay-table-wrap" role="region" aria-label="Cuatro configuraciones de colaboración entre humanos y máquinas" tabindex="0"><table class="essay-comparison" aria-label="Cuatro configuraciones de colaboración entre humanos y máquinas">
+<thead>
+<tr class="header">
+<th scope="col"><strong>Configuración</strong></th>
+<th scope="col"><strong>Distribución de funciones</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Humano pensante – Máquina operaria</th>
+<td>El humano concibe la solución y la máquina ejecuta las instrucciones.</td>
+</tr>
+<tr>
+<th scope="row">Humano pensante – Máquina pensante</th>
+<td>Ambos contribuyen a elaborar soluciones y el humano conserva su capacidad de evaluación y decisión.</td>
+</tr>
+<tr>
+<th scope="row">Máquina pensante – Máquina operaria</th>
+<td>Un sistema genera o selecciona una solución y otro ejecuta las acciones correspondientes.</td>
+</tr>
+<tr>
+<th scope="row">Máquina pensante – Humano operario</th>
+<td>La máquina proporciona las instrucciones y el humano las lleva a cabo, sin intervenir necesariamente en su elaboración ni comprender plenamente su fundamento.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Estas cuatro configuraciones constituyen una propuesta conceptual para analizar determinadas formas de colaboración entre humanos y máquinas, no una clasificación científica validada ni un conjunto exhaustivo de categorías excluyentes.</p>
+<p>Una misma persona puede desempeñar diferentes papeles a lo largo de una jornada laboral. También un mismo sistema puede participar tanto en la elaboración de una solución como en su ejecución.</p>
+<p>Para comprender esta distribución conviene distinguir tres dimensiones:</p>
+<ul>
+<li><strong>La función:</strong> quién concibe una solución y quién la ejecuta.</li>
+<li><strong>El conocimiento:</strong> quién comprende el problema, la solución y sus limitaciones.</li>
+<li><strong>La autonomía:</strong> quién dispone de capacidad para decidir, cuestionar o modificar el procedimiento.</li>
+</ul>
+<p>Estas dimensiones no tienen por qué coincidir. Una persona puede desempeñar una función de ejecución y poseer un conocimiento profundo de la actividad que realiza. También puede disponer de ese conocimiento y trabajar en una organización que apenas le concede margen para ejercerlo.</p>
+<p>Sin embargo, la última de estas configuraciones merece especial atención porque representa una posible inversión de los papeles que tradicionalmente asociábamos a los humanos y las máquinas.</p>
+<p>Durante siglos hemos desarrollado herramientas destinadas a reducir el esfuerzo que requieren determinadas actividades, tanto físicas como intelectuales. Los sistemas de inteligencia artificial amplían esta posibilidad a tareas como la interpretación de información, la elaboración de propuestas o la selección de alternativas.</p>
+<p>¿Qué funciones conservaremos los seres humanos a medida que se amplíen las posibilidades de automatización?</p>
+<figure class="essay-infographic" id="infografia-01">
+<a href="12-infografia-01-pensantes-y-operarios.webp" aria-label="Abrir la infografía Pensantes y operarios a tamaño original"><img src="12-infografia-01-pensantes-y-operarios.webp" width="1100" height="1320" alt="Cuatro configuraciones de colaboración entre humanos y máquinas, según quién elabora y quién ejecuta las soluciones. Descripción textual disponible debajo." loading="lazy" decoding="async"></a>
+<figcaption>Pensantes y operarios<span class="essay-image-credit">Elaboración propia. Modelo conceptual, no clasificación científica.</span></figcaption>
+<details><summary>Descripción textual de la infografía</summary><p>Cuatro configuraciones de colaboración entre humanos y máquinas:</p><ul><li><strong>Humano pensante – Máquina operaria:</strong> el humano concibe la solución; la máquina ejecuta.</li><li><strong>Humano pensante – Máquina pensante:</strong> ambos elaboran soluciones; el humano evalúa y decide.</li><li><strong>Máquina pensante – Máquina operaria:</strong> un sistema elabora la solución y otro la ejecuta.</li><li><strong>Máquina pensante – Humano operario:</strong> la máquina elabora la solución; el humano la ejecuta.</li></ul><p>La distinción se basa en las funciones desempeñadas. Las personas y los sistemas pueden asumir funciones diferentes. «Pensante», aplicado a una máquina, se utiliza en sentido funcional.</p></details>
+</figure><h2 id="el-profesional-operario">El profesional-operario</h2>
+<p>Un programador no es necesariamente mejor profesional por escribir manualmente todas las líneas de código que necesita.</p>
+<p>La programación ha evolucionado mediante la incorporación de lenguajes de mayor nivel de abstracción, bibliotecas, componentes reutilizables, entornos de desarrollo y herramientas que permiten automatizar tareas repetitivas.</p>
+<p>Estas herramientas han permitido que los profesionales se concentren en problemas más complejos sin resolver de nuevo cuestiones que otros ya habían solucionado. La inteligencia artificial puede representar una continuación de este proceso.</p>
+<p>Un desarrollador puede delegar la escritura de una parte considerable del código y seguir conservando la responsabilidad intelectual sobre el producto que está construyendo. Puede decidir su arquitectura, valorar diferentes soluciones, detectar errores, anticipar dificultades y comprender las implicaciones de sus decisiones.</p>
+<p>El dominio de un oficio no requiere realizar manualmente todos los procedimientos que lo componen.</p>
+<p>Sin embargo, podemos imaginar otra forma de ejercer la actividad profesional. Una persona solicita soluciones a una inteligencia artificial, las incorpora a su trabajo y recurre nuevamente a la herramienta cuando estas presentan problemas que no sabe interpretar.</p>
+<p>En este caso, no solo ha delegado parte de la producción, sino también parte de la comprensión de aquello que produce.</p>
+<p>Podríamos denominar <em>profesional-operario</em> a quien desempeña una actividad considerada tradicionalmente intelectual, pero cuya participación se concentra en ejecutar, trasladar o integrar soluciones elaboradas por otros, sin haber adquirido necesariamente las competencias para evaluarlas de forma autónoma.</p>
+<p>El concepto no pretende descalificar a quienes utilizan herramientas de inteligencia artificial, a quienes realizan tareas de ejecución ni a quienes están aprendiendo un oficio. Describe una forma de dependencia que puede aparecer cuando la capacidad de producir resultados deja de estar vinculada a la adquisición del conocimiento necesario para comprenderlos.</p>
+<p>La aparición de esta figura profesional no tiene por qué ser consecuencia de una decisión individual. También puede ser el resultado de una organización del trabajo que prima la ejecución sobre la comprensión, recompensa la rapidez de los resultados y considera prescindible el tiempo dedicado a adquirir conocimiento.</p>
+<p>Pensemos en dos analistas de datos que utilizan inteligencia artificial para preparar un conjunto de datos. Ambos obtienen un código que se ejecuta sin errores y genera una gráfica. Uno de ellos está capacitado para identificar si durante el proceso se han eliminado registros relevantes, se han introducido duplicidades o se han interpretado de forma incorrecta los valores ausentes. El otro puede no advertir que los resultados son incorrectos, precisamente porque el código ha funcionado.</p>
+<p>No todos los errores se manifiestan como errores de funcionamiento. Una aplicación puede ejecutarse, una gráfica puede resultar convincente y un informe puede parecer impecable sin que los resultados sean correctos.</p>
+<p>La distinción fundamental no se encuentra entre quien utiliza inteligencia artificial y quien no la utiliza, sino en el grado de comprensión y autonomía que cada profesional conserva sobre su actividad. No se trata de exigir que pueda resolver por sí solo todos los problemas, sino de que disponga de criterios para reconocer sus limitaciones, evaluar las soluciones y solicitar ayuda cuando sea necesario.</p>
+<figure class="essay-infographic" id="infografia-02">
+<a href="12-infografia-02-un-mismo-resultado.webp" aria-label="Abrir la infografía Un mismo resultado, dos formas de trabajar a tamaño original"><img src="12-infografia-02-un-mismo-resultado.webp" width="1100" height="1320" alt="Dos programadores solicitan código a una IA: uno examina y evalúa la solución; el otro delega también el razonamiento. Ambos pueden obtener una aplicación que funciona. Descripción textual disponible debajo." loading="lazy" decoding="async"></a>
+<figcaption>Un mismo resultado, dos formas de trabajar<span class="essay-image-credit">Elaboración propia. Ejemplo conceptual.</span></figcaption>
+<details><summary>Descripción textual de la infografía</summary><p>Dos programadores solicitan código a la IA para desarrollar una aplicación.</p><ul><li><strong>Delega parte de la ejecución:</strong> examina el código y comprende qué hace; comprueba su encaje en el proyecto; analiza los problemas, evalúa y modifica el código.</li><li><strong>Delega también el razonamiento:</strong> copia y ejecuta el código sin comprenderlo por completo; devuelve el error a la IA para que lo solucione; incorpora la corrección y repite hasta que funciona.</li></ul><p>Ambos procedimientos pueden conducir a una aplicación que funciona. El resultado no basta para evaluar el dominio del oficio. La diferencia está en la capacidad para comprender y evaluar la solución, detectar problemas e intervenir cuando sea necesario.</p></details>
+</figure><h2 id="producir-código-o-aprender-a-programar">¿Producir código o aprender a programar?</h2>
+<p>En enero de 2026, Judy Hanwen Shen y Alex Tamkin difundieron una prepublicación titulada <a href="https://arxiv.org/abs/2601.20245v3"><em>How AI Impacts Skill Formation</em></a>, centrada en los efectos de la inteligencia artificial sobre la adquisición de competencias de programación. <a class="essay-citation" id="cite-7" href="#ref-7" aria-label="Referencia 7">[7]</a></p>
+<p>En el experimento principal se analizaron los resultados de 52 participantes con experiencia previa en Python, pero sin experiencia en Trio, la biblioteca de programación asíncrona que debían aprender a utilizar.</p>
+<p>Los participantes fueron asignados al azar a dos grupos de 26 personas. Uno disponía de asistencia mediante inteligencia artificial durante la realización de dos tareas de programación. El otro debía resolverlas sin esa asistencia.</p>
+<p>Una vez finalizada esta fase, ambos grupos realizaron una prueba de conocimientos sin acceso a la inteligencia artificial.</p>
+<p>En la <a href="https://arxiv.org/html/2601.20245v3">versión revisada del 23 de noviembre de 2026</a>, los resultados muestran una diferencia media de 4,15 puntos sobre los 27 posibles de la prueba, desfavorable al grupo que había utilizado inteligencia artificial. Esto equivale a 15,4 puntos porcentuales al expresar las puntuaciones sobre 100. La diferencia fue estadísticamente significativa (p = 0,010).</p>
+<p>Al mismo tiempo, el experimento principal no encontró una diferencia estadísticamente significativa en el tiempo empleado para resolver los ejercicios. Esto no demuestra que ambos grupos trabajaran a la misma velocidad, sino que el estudio no permitió establecer una diferencia concluyente.</p>
+<p>En un análisis exploratorio de los distintos tipos de preguntas, la mayor diferencia entre ambos grupos apareció en las relacionadas con la identificación y el diagnóstico de errores de programación (<em>debugging</em>).</p>
+<p>El resultado es especialmente interesante porque la capacidad para detectar y resolver errores constituye una de las competencias que necesitamos conservar si pretendemos delegar parte de la producción de código en una máquina.</p>
+<p>El estudio aportaba otra observación igualmente relevante: los resultados variaron según la forma en que los participantes utilizaron la inteligencia artificial.</p>
+<p>Los investigadores identificaron seis patrones de interacción. Algunos participantes delegaron la práctica totalidad de la escritura del código, aumentaron de forma progresiva su dependencia de la herramienta o recurrieron a ella repetidamente para solucionar errores que no habían comprendido.</p>
+<p>Otros utilizaron la máquina para solicitar explicaciones, formular preguntas conceptuales o comprender el código que habían generado.</p>
+<p>Los patrones que implicaban una mayor participación intelectual se asociaron a mejores puntuaciones medias en la evaluación de conocimientos. El análisis se basa en grupos pequeños de participantes y los patrones no fueron asignados al azar. Por tanto, no permite atribuir de forma causal esas diferencias a una determinada manera de utilizar la herramienta.</p>
+<p>El experimento se limita a una tarea acotada de aprendizaje de una biblioteca de programación y a una evaluación posterior inmediata. No demuestra que utilizar inteligencia artificial provoque una pérdida generalizada de competencias profesionales ni permite establecer sus efectos a largo plazo.</p>
+<p>Sin embargo, proporciona evidencias de que la forma en que utilizamos estas herramientas puede influir en los conocimientos que adquirimos mientras trabajamos.</p>
+<p>La máquina puede resolver un problema para nosotros o puede ayudarnos a desarrollar la capacidad de resolverlo.</p>
+<p>El resultado inmediato puede ser semejante. El aprendizaje que se produce durante el proceso puede ser muy diferente.</p>
+<figure class="essay-infographic" id="infografia-03">
+<a href="12-infografia-03-producir-codigo-o-aprender.webp" aria-label="Abrir la infografía Producir código o aprender a programar a tamaño original"><img src="12-infografia-03-producir-codigo-o-aprender.webp" width="1100" height="1540" alt="Diseño experimental y resultados de Shen y Tamkin: 52 participantes, diferencia de −4,15 puntos en la prueba de conocimientos con IA y seis patrones exploratorios de interacción. Descripción textual disponible debajo." loading="lazy" decoding="async"></a>
+<figcaption>Producir código o aprender a programar<span class="essay-image-credit">Elaboración propia a partir de Shen y Tamkin (2026), arXiv:2601.20245v3. Versión revisada el 23 de noviembre de 2026.</span></figcaption>
+<details><summary>Descripción textual de la infografía</summary><p>52 participantes con experiencia previa en Python, sin experiencia en Trio, se asignaron aleatoriamente a dos grupos: 26 sin IA y 26 con IA. Resolvieron dos tareas de programación y después realizaron una prueba de conocimientos sin IA.</p><ul><li>El grupo con IA obtuvo una puntuación media 4,15 puntos inferior a la del grupo sin IA, sobre un máximo de 27 puntos (−15,4 puntos porcentuales; p = 0,010).</li><li>No se encontró una diferencia estadísticamente significativa en el tiempo de resolución. Esto no demuestra que los tiempos sean iguales.</li></ul><p>Los seis patrones de interacción observados se agrupan según sus puntuaciones medias:</p><ul><li><strong>24–39 %:</strong> delegación del código, dependencia progresiva y depuración delegada.</li><li><strong>65–86 %:</strong> generación y comprensión, código con explicaciones y preguntas conceptuales.</li></ul><p>Este análisis exploratorio se basa en grupos pequeños no asignados al azar. Las diferencias entre patrones no permiten establecer causalidad. El estudio evaluó el aprendizaje inmediato, no a largo plazo. <a href="#ref-7">Referencia del estudio [7]</a>.</p></details>
+</figure><h2 id="el-error-como-parte-del-oficio">El error como parte del oficio</h2>
+<p>Existe un elemento del aprendizaje profesional que a menudo tendemos a considerar un obstáculo para la productividad: el error.</p>
+<p>Un programador que encuentra un problema en una aplicación debe formular hipótesis sobre su origen, examinar el comportamiento del sistema, descartar posibles causas y comprobar si la solución que ha elaborado funciona.</p>
+<p>Durante ese proceso puede adquirir conocimientos que quizá no habría adquirido si el código hubiera funcionado correctamente desde el primer momento. No es el error en sí mismo el que proporciona conocimiento, sino el trabajo intelectual necesario para comprenderlo y resolverlo.</p>
+<p>Algo parecido sucede en otras profesiones. Un diseñador aprende cuando una solución de interacción que parecía adecuada genera dificultades durante una prueba con usuarios. Un analista de datos aprende cuando descubre que una transformación incorrecta ha alterado los resultados de su análisis.</p>
+<p>La resolución de estos problemas contribuye a desarrollar un tipo de conocimiento que no se obtiene únicamente mediante el estudio de instrucciones o procedimientos.</p>
+<p>En 1966, el filósofo y científico Michael Polanyi publicó <a href="https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368"><em>The Tacit Dimension</em></a>, donde desarrolló su reflexión sobre el conocimiento tácito: aquellos conocimientos que utilizamos y que no siempre podemos expresar o transmitir por completo mediante explicaciones explícitas. <a class="essay-citation" id="cite-5" href="#ref-5" aria-label="Referencia 5">[5]</a></p>
+<p>La experiencia profesional contiene una parte importante de este conocimiento.</p>
+<p>Un trabajador experimentado puede identificar que algo no funciona correctamente antes de ser capaz de explicar con precisión la causa. Esta capacidad no surge necesariamente de una regla aprendida de memoria, sino de la acumulación de experiencias, de situaciones semejantes y de problemas que ha resuelto anteriormente.</p>
+<p>La inteligencia artificial puede contribuir a desarrollar este conocimiento cuando acompaña al profesional en el proceso de análisis y resolución de problemas.</p>
+<p>Pero también puede evitar que ese proceso llegue a producirse, si resuelve cada dificultad antes de que el trabajador haya tenido ocasión de comprenderla.</p>
+<p>Podemos eliminar una fuente de frustración y, al mismo tiempo, eliminar una oportunidad de aprendizaje.</p>
+<p>El objetivo no debería ser preservar las dificultades, sino preservar las oportunidades de aprendizaje que algunas de esas dificultades proporcionaban.</p>
+<p>Esta posibilidad nos obliga a reconsiderar qué entendemos por eficiencia, especialmente cuando evaluamos el trabajo de personas que todavía están adquiriendo las competencias de su oficio.</p>
+<h2 id="desaprender-y-no-llegar-a-aprender">Desaprender y no llegar a aprender</h2>
+<p>Cuando hablamos del deterioro o la pérdida de cualificación asociados a determinadas formas de organización del trabajo y automatización, suele utilizarse el término inglés <em>deskilling</em>.</p>
+<p>Sin embargo, conviene diferenciar dos fenómenos.</p>
+<p>El primero es la pérdida o el deterioro de una habilidad que una persona había adquirido anteriormente. Un profesional puede dejar de practicar determinados procedimientos porque una herramienta los realiza en su lugar y experimentar dificultades si necesita volver a ejecutarlos sin esa ayuda.</p>
+<p>El segundo fenómeno consiste en que determinadas competencias no lleguen a adquirirse.</p>
+<p>Imaginemos a dos generaciones de trabajadores que desempeñan una misma actividad profesional.</p>
+<p>La primera ha aprendido su oficio antes de que existieran herramientas capaces de resolver buena parte de sus dificultades. Cuando las incorpora a su trabajo, dispone de conocimientos y experiencias desde los que puede evaluar sus resultados.</p>
+<p>La segunda comienza a ejercer su actividad cuando esas herramientas ya forman parte del trabajo habitual.</p>
+<p>Si determinados problemas son resueltos por la máquina desde el comienzo de su carrera, quizá no recorra el proceso de aprendizaje que permitió a la generación anterior desarrollar algunas de sus competencias.</p>
+<p>No podemos afirmar que esta segunda generación vaya a ser menos competente. Es posible que adquiera otras capacidades, que aprenda con mayor rapidez o que pueda concentrarse desde el principio en cuestiones más complejas. Tampoco podemos presuponer que las nuevas competencias sustituyan todas aquellas que han dejado de adquirirse.</p>
+<p>Existe una diferencia entre dejar de utilizar un conocimiento que ya poseemos y no haber tenido nunca la oportunidad de adquirirlo.</p>
+<p>Esta diferencia puede resultar especialmente importante cuando el ejercicio de una profesión requiere supervisar sistemas automatizados.</p>
+<figure class="essay-infographic" id="infografia-04">
+<a href="12-infografia-04-desaprender-y-no-llegar-a-aprender.webp" aria-label="Abrir la infografía Desaprender y no llegar a aprender a tamaño original"><img src="12-infografia-04-desaprender-y-no-llegar-a-aprender.webp" width="1100" height="1320" alt="Dos gráficos conceptuales distinguen el deterioro de una competencia ya adquirida de la posibilidad de no adquirirla si se delega desde el comienzo. Descripción textual disponible debajo." loading="lazy" decoding="async"></a>
+<figcaption>Desaprender y no llegar a aprender<span class="essay-image-credit">Elaboración propia. Trayectorias hipotéticas, no datos empíricos.</span></figcaption>
+<details><summary>Descripción textual de la infografía</summary><p>Los dos esquemas representan el dominio de una competencia concreta a lo largo de la trayectoria profesional.</p><ul><li><strong>Desaprender:</strong> una competencia ya adquirida puede deteriorarse tras incorporar IA si el profesional deja de practicar las tareas que la ejercitan.</li><li><strong>No llegar a aprender:</strong> cuando la IA se utiliza desde el comienzo, la competencia puede desarrollarse si se practica, pero quizá no llegue a adquirirse si se delegan las tareas que permiten ejercitarla.</li></ul><p>Perder una competencia no equivale a no adquirirla. Las nuevas generaciones pueden desarrollar otras capacidades. Estos esquemas no representan la competencia profesional en su conjunto ni corresponden a datos empíricos.</p></details>
+</figure><h2 id="las-tareas-sencillas-también-tienen-una-función">Las tareas sencillas también tienen una función</h2>
+<p>En 1991, Jean Lave y Etienne Wenger publicaron <a href="https://doi.org/10.1017/CBO9780511815355"><em>Situated Learning: Legitimate Peripheral Participation</em></a>, una obra que concibe el aprendizaje como un proceso social ligado a la participación progresiva en una comunidad de práctica. <a class="essay-citation" id="cite-6" href="#ref-6" aria-label="Referencia 6">[6]</a></p>
+<p>Los recién llegados comienzan a participar desde posiciones periféricas y, mediante su interacción con personas más experimentadas y la asunción gradual de nuevas responsabilidades, avanzan hacia una participación más plena en las prácticas de la comunidad. Los autores denominaron a este proceso <em>legitimate peripheral participation</em>, o participación periférica legítima.</p>
+<p>Esta perspectiva resulta útil para comprender la función que desempeñan muchas de las tareas asignadas a los profesionales que se encuentran al inicio de su carrera.</p>
+<p>Desde el punto de vista de un trabajador experimentado, determinadas actividades pueden parecer sencillas, repetitivas o poco estimulantes.</p>
+<p>Para quien está aprendiendo, esas mismas actividades pueden constituir una primera aproximación al funcionamiento de un sistema, a los procedimientos de una organización o a los criterios utilizados por los compañeros que supervisan su trabajo.</p>
+<p>Un desarrollador principiante puede comenzar realizando pequeñas modificaciones en una aplicación existente. Un diseñador novel puede trabajar en la adaptación de componentes de un sistema de diseño. Un analista que inicia su carrera puede dedicar una parte considerable de su tiempo a limpiar y preparar datos.</p>
+<p>La utilidad de estas tareas no reside únicamente en el resultado que producen para la organización. También contribuyen a formar a los profesionales que asumirán responsabilidades más complejas en el futuro.</p>
+<p>Si una empresa automatiza estas actividades porque una máquina puede realizarlas con mayor rapidez, puede obtener un beneficio productivo inmediato.</p>
+<p>Pero, si no modifica al mismo tiempo sus procedimientos de formación, corre el riesgo de eliminar uno de los espacios en los que tradicionalmente se adquirían determinados conocimientos.</p>
+<p>No necesitamos mantener trabajos innecesarios para que las personas aprendan. Necesitamos mecanismos que sustituyan su función formativa para que la desaparición de esos trabajos no implique también la desaparición del aprendizaje que se producía al realizarlos.</p>
+<h2 id="quién-formará-a-los-profesionales-del-futuro">¿Quién formará a los profesionales del futuro?</h2>
+<p>La cuestión adquiere una dimensión adicional cuando dejamos de analizar los efectos de la inteligencia artificial sobre el aprendizaje individual y observamos su posible influencia en el mercado laboral.</p>
+<p>El 12 de agosto de 2026, Erik Brynjolfsson, Bharat Chandar y Ruyu Chen publicaron una versión revisada de su documento de trabajo <a href="https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"><em>Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence</em></a>, difundido por primera vez en 2025. <a class="essay-citation" id="cite-10" href="#ref-10" aria-label="Referencia 10">[10]</a></p>
+<p>A partir de datos administrativos de nóminas de ADP relativos a millones de trabajadores estadounidenses, los investigadores observaron una evolución diferente del empleo entre los trabajadores jóvenes y los más experimentados en las ocupaciones con una mayor exposición a la inteligencia artificial.</p>
+<p>Según sus estimaciones, en junio de 2026 el empleo de los trabajadores de entre 22 y 25 años en ocupaciones expuestas a esta tecnología se situaba un 19 % por debajo del nivel que habría alcanzado si hubiera seguido la misma evolución que el empleo de los jóvenes en ocupaciones menos expuestas.</p>
+<p>Esta divergencia se producía principalmente por una reducción de las contrataciones, más que por un aumento de las salidas de trabajadores de las empresas.</p>
+<p>Los propios autores advierten que estos resultados constituyen indicadores descriptivos y no estimaciones causales. Algunas diferencias en las tendencias precedían a la expansión de la IA generativa, y la brecha observada se atenúa al controlar por nivel educativo. Tampoco encontraron evidencias de un desplazamiento generalizado del empleo en el conjunto de la economía. El dato del 19 % no representa, por tanto, un porcentaje de jóvenes despedidos a causa de la inteligencia artificial.</p>
+<p>Sin embargo, la investigación permite plantear una cuestión que va más allá de las dificultades de acceso al mercado laboral de las nuevas generaciones.</p>
+<p>Los profesionales experimentados que hoy supervisan el trabajo de los sistemas de inteligencia artificial fueron, en algún momento, profesionales principiantes.</p>
+<p>La experiencia que les permite asumir responsabilidades complejas no apareció de forma espontánea. Fue adquirida mediante la formación, la práctica, la resolución de problemas y la relación con otros profesionales.</p>
+<p>Si las organizaciones reducen las oportunidades de incorporación de trabajadores principiantes porque una máquina puede realizar parte de las actividades que antes se les encomendaban, podrían estar comprometiendo la formación de los profesionales experimentados que necesitarán en el futuro.</p>
+<p>Nos encontraríamos ante una posible paradoja generacional: utilizar el conocimiento acumulado por una generación para automatizar las tareas mediante las que la siguiente habría adquirido ese mismo conocimiento.</p>
+<p>Una organización puede reducir su necesidad actual de profesionales principiantes sin haber reducido su necesidad futura de profesionales experimentados. La dificultad reside en que los segundos no pueden existir sin algún proceso que permita formar a los primeros.</p>
+<p>Esta situación no es una consecuencia inevitable de la inteligencia artificial. Dependerá, entre otros factores, de las políticas de contratación, de los sistemas educativos y de la capacidad de las organizaciones para desarrollar nuevos procedimientos de aprendizaje profesional.</p>
+<p>Pero resulta difícil imaginar cómo vamos a garantizar la existencia de profesionales capaces de supervisar sistemas cada vez más complejos si dejamos de ofrecer oportunidades para adquirir las competencias que exige esa supervisión.</p>
+<figure class="essay-infographic" id="infografia-05">
+<a href="12-infografia-05-la-paradoja-generacional.webp" aria-label="Abrir la infografía La paradoja generacional a tamaño original"><img src="12-infografia-05-la-paradoja-generacional.webp" width="1100" height="1320" alt="Dos escenarios de transmisión del conocimiento profesional tras automatizar tareas formativas: riesgo de discontinuidad o posible continuidad mediante nuevos mecanismos de formación. Descripción textual disponible debajo." loading="lazy" decoding="async"></a>
+<figcaption>La paradoja generacional<span class="essay-image-credit">Elaboración propia. Escenarios conceptuales, no una predicción.</span></figcaption>
+<details><summary>Descripción textual de la infografía</summary><p>Una generación experimentada posee conocimientos acumulados mediante formación y práctica. Si la máquina asume parte de las tareas formativas de los principiantes, existen dos escenarios posibles:</p><ul><li><strong>Sin alternativas de aprendizaje:</strong> disminuyen las oportunidades de práctica y formación, con riesgo de discontinuidad del conocimiento profesional.</li><li><strong>Con nuevos mecanismos de formación:</strong> la práctica guiada, la mentoría y el aprendizaje progresivo pueden favorecer la continuidad del conocimiento profesional.</li></ul><p>Los profesionales experimentados de mañana necesitan oportunidades de aprendizaje hoy. ¿Cómo formaremos a quienes supervisarán los sistemas del futuro?</p></details>
+</figure><h2 id="la-productividad-y-la-capacidad-profesional">La productividad y la capacidad profesional</h2>
+<p>Las organizaciones pueden evaluar la productividad mediante indicadores relacionados con los resultados obtenidos y los recursos empleados para conseguirlos.</p>
+<p>El número de incidencias resueltas, el tiempo necesario para completar una tarea, la cantidad de funcionalidades desarrolladas o el volumen de documentación elaborada pueden utilizarse para evaluar el rendimiento de los trabajadores.</p>
+<p>La incorporación de inteligencia artificial puede mejorar estos indicadores.</p>
+<p>En 2025, Erik Brynjolfsson, Danielle Li y Lindsey Raymond publicaron en <em>The Quarterly Journal of Economics</em> el estudio <a href="https://doi.org/10.1093/qje/qjae044"><em>Generative AI at Work</em></a>, en el que analizaron la introducción gradual de un asistente de inteligencia artificial generativa a partir de datos de 5.172 agentes de atención al cliente. Esta cifra corresponde al conjunto de la muestra, incluidos trabajadores que no tuvieron acceso al asistente durante el periodo estudiado. <a class="essay-citation" id="cite-9" href="#ref-9" aria-label="Referencia 9">[9]</a></p>
+<p>Los investigadores observaron un incremento medio de la productividad del 15 %, medido a partir del número de incidencias resueltas por hora. Los beneficios fueron especialmente relevantes entre los trabajadores menos experimentados y con menores niveles iniciales de rendimiento.</p>
+<p>El estudio también encontró evidencias compatibles con un efecto positivo sobre el aprendizaje de los trabajadores y su fluidez en inglés. Los autores examinaron, entre otras cuestiones, el rendimiento durante interrupciones del funcionamiento del asistente. Los agentes expuestos al asistente atendían las consultas en menos tiempo durante esos periodos, un resultado compatible con un aprendizaje que persistía cuando la asistencia no estaba disponible. Las interrupciones eran poco frecuentes y las estimaciones correspondientes presentan incertidumbre.</p>
+<p>Estos resultados son importantes porque muestran que el uso de inteligencia artificial no tiene por qué producir una reducción de las competencias profesionales. También puede facilitar su adquisición y contribuir a distribuir conocimientos que anteriormente se encontraban concentrados en los trabajadores más experimentados.</p>
+<p>Encontramos resultados semejantes en otros ámbitos.</p>
+<p>En 2023, Majeed Kazemitabaar y otros investigadores estudiaron la utilización de generadores de código en el aprendizaje inicial de la programación. En <a href="https://arxiv.org/abs/2302.07427">el experimento</a>, 69 participantes de entre 10 y 17 años completaron las fases de formación y evaluación. <a class="essay-citation" id="cite-8" href="#ref-8" aria-label="Referencia 8">[8]</a></p>
+<p>El grupo que tuvo acceso a una herramienta de generación de código durante los ejercicios de escritura obtuvo mejores resultados en estas tareas, sin un deterioro observado del rendimiento en las posteriores tareas de modificación manual. Tampoco se encontró una diferencia estadísticamente significativa entre ambos grupos en la prueba de retención realizada una semana después.</p>
+<p>Los estudios se centran en poblaciones, tareas y contextos diferentes, por lo que sus resultados no son directamente comparables. Sin embargo, nos ayudan a evitar una interpretación demasiado simplista del fenómeno que estamos analizando.</p>
+<p>La inteligencia artificial puede sustituir el esfuerzo intelectual del trabajador, pero también puede facilitarle el acceso a conocimientos que antes le resultaban difíciles de adquirir.</p>
+<p>Más que determinar si la IA perjudica o beneficia al aprendizaje, debemos preguntarnos en qué condiciones produce cada efecto, qué formas de interacción los favorecen y qué objetivos persiguen las organizaciones cuando incorporan estas herramientas.</p>
+<p>Conviene distinguir, sobre todo, entre la productividad de un profesional cuando dispone de asistencia y las competencias que adquiere mientras realiza su actividad.</p>
+<p>Ambas cuestiones están relacionadas, pero no son equivalentes.</p>
+<h2 id="cuando-la-organización-mide-el-resultado-y-no-el-conocimiento">Cuando la organización mide el resultado y no el conocimiento</h2>
+<p>Imaginemos una organización que evalúa a sus desarrolladores por el número de funcionalidades que consiguen implementar durante una semana.</p>
+<p>Uno de ellos dedica parte de su tiempo a comprender la arquitectura del sistema, contrastar las soluciones que le proporciona la inteligencia artificial y aprender a resolver los errores que aparecen durante el desarrollo.</p>
+<p>Otro incorpora las soluciones generadas por la máquina con mayor rapidez, sin dedicar el mismo esfuerzo a comprenderlas, siempre que supere los criterios de aceptación establecidos.</p>
+<p>Si al finalizar la semana el segundo ha completado más funcionalidades, el indicador de productividad puede situarlo por delante del primero.</p>
+<p>El indicador puede ser adecuado para medir el volumen de trabajo realizado. El problema aparece cuando utilizamos esa medida para evaluar de forma global la aportación profesional de los trabajadores.</p>
+<p>Convendría distinguir tres dimensiones de evaluación:</p>
+<div class="essay-table-wrap" role="region" aria-label="Tres dimensiones de evaluación del trabajo" tabindex="0"><table class="essay-comparison" aria-label="Tres dimensiones de evaluación del trabajo">
+<thead>
+<tr class="header">
+<th scope="col">Dimensión</th>
+<th scope="col">Qué evaluamos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Productividad</th>
+<td>Qué cantidad de trabajo se realiza y con qué recursos.</td>
+</tr>
+<tr>
+<th scope="row">Calidad</th>
+<td>Si el resultado satisface los requisitos y resuelve el problema.</td>
+</tr>
+<tr>
+<th scope="row">Competencia profesional</th>
+<td>Si quien realiza el trabajo dispone de criterios para justificar decisiones, detectar problemas e intervenir cuando sea necesario.</td>
+</tr>
+</tbody>
+</table>
+</div><p>La organización puede saber cuántas tareas se han completado y si el producto funciona, sin conocer hasta qué punto sus trabajadores comprenden su funcionamiento o están capacitados para mantenerlo. Así puede recompensar la producción inmediata sin contemplar sus efectos sobre la capacidad profesional a largo plazo.</p>
+<p>Nos encontramos de nuevo ante una cuestión que hemos abordado en otros artículos de esta colección: los indicadores que utilizamos para evaluar el éxito de un sistema contribuyen a condicionar el comportamiento de quienes participan en él.</p>
+<p>Si la organización recompensa exclusivamente la rapidez de ejecución, no debería sorprendernos que los trabajadores intenten reducir el tiempo dedicado a comprender aquello que ejecutan.</p>
+<p>Si queremos preservar el conocimiento profesional, probablemente debamos incorporarlo también a nuestra manera de evaluar el trabajo. Las revisiones entre compañeros, la capacidad para explicar una decisión técnica o el análisis de problemas no previstos por las herramientas pueden contribuir a conocer aspectos del trabajo profesional que no aparecen en los indicadores de productividad.</p>
+<p>Una organización que evalúa exclusivamente sus resultados puede conocer su capacidad productiva actual sin conocer su capacidad profesional futura.</p>
+<h2 id="una-nueva-forma-de-desigualdad">Una nueva forma de desigualdad</h2>
+<p>Hasta ahora, hemos considerado la distinción entre pensantes y operarios desde la perspectiva de las funciones que desempeñan los individuos dentro de una actividad.</p>
+<p>Pero ¿qué sucede si trasladamos esta distinción al conjunto de la sociedad?</p>
+<p>Podríamos imaginar un escenario en el que una parte de los trabajadores conserva las competencias necesarias para formular problemas, establecer objetivos, interpretar información, dirigir sistemas inteligentes y evaluar sus resultados.</p>
+<p>Otra parte de los trabajadores podría desempeñar actividades cuya concepción depende en gran medida de las soluciones proporcionadas por esos mismos sistemas.</p>
+<p>En ese escenario, ambos grupos tendrían acceso a herramientas semejantes y podrían incluso realizar actividades que recibieran la misma denominación profesional.</p>
+<p>La diferencia residiría en el grado de autonomía intelectual con el que desempeñan su trabajo.</p>
+<p>Una persona que conoce los fundamentos de aquello que hace dispone, en principio, de más recursos para contrastar soluciones, identificar alternativas y adaptarse a cambios en las herramientas que utiliza.</p>
+<p>Una persona que depende de la herramienta para formular los problemas y resolverlos dispone de un margen de actuación diferente.</p>
+<p>No estamos ante una división simple entre personas que poseen conocimientos y personas que carecen de ellos. El conocimiento se distribuye de forma desigual en cualquier sociedad y todos dependemos, en numerosos aspectos de nuestra vida, de las competencias de otros.</p>
+<p>Lo que debemos analizar es si determinadas formas de automatización pueden contribuir a concentrar la capacidad de comprender, dirigir y cuestionar los procesos productivos en un grupo cada vez más reducido de personas u organizaciones.</p>
+<p>Existe, además, una dimensión colectiva de esta dependencia. Si los procedimientos necesarios para dirigir una actividad quedan concentrados en sistemas que una organización no comprende o no controla, la vulnerabilidad no afecta únicamente al trabajador individual. Puede afectar también a empresas, instituciones públicas y comunidades profesionales.</p>
+<p>La igualdad de acceso a una herramienta puede mejorar las oportunidades de muchas personas. Pero no garantiza, por sí sola, una distribución equivalente del conocimiento, de la capacidad de decisión o del control sobre el trabajo.</p>
+<p>También debemos considerar la posibilidad contraria: que la inteligencia artificial facilite la adquisición de conocimientos, reduzca barreras formativas y permita a un número mayor de personas participar en actividades intelectuales que antes se encontraban fuera de su alcance.</p>
+<p>La tecnología puede favorecer ambos escenarios.</p>
+<h2 id="diseñar-para-ampliar-las-capacidades-humanas">Diseñar para ampliar las capacidades humanas</h2>
+<p>En 2015, el economista David Autor publicó <a href="https://doi.org/10.1257/jep.29.3.3"><em>Why Are There Still So Many Jobs? The History and Future of Workplace Automation</em></a>, un análisis sobre la evolución histórica de la automatización y sus efectos sobre el empleo. <a class="essay-citation" id="cite-3" href="#ref-3" aria-label="Referencia 3">[3]</a></p>
+<p>Autor destacaba que la tecnología no solo sustituye determinadas actividades humanas, sino que también puede complementar las competencias de los trabajadores, modificar la distribución de las tareas y generar nuevas oportunidades profesionales.</p>
+<p>Cuatro años después, Daron Acemoglu y Pascual Restrepo desarrollaron, en <a href="https://doi.org/10.1257/jep.33.2.3"><em>Automation and New Tasks: How Technology Displaces and Reinstates Labor</em></a>, un marco de análisis basado en la distribución de tareas entre trabajo humano y capital. Su planteamiento distingue entre el desplazamiento de tareas anteriormente realizadas por personas y la aparición de nuevas tareas que permiten reincorporar el trabajo humano al proceso productivo. <a class="essay-citation" id="cite-4" href="#ref-4" aria-label="Referencia 4">[4]</a></p>
+<p>Desde esta perspectiva, no deberíamos preguntarnos únicamente qué profesiones desaparecerán como consecuencia de la inteligencia artificial, sino qué funciones conservarán los profesionales dentro de las actividades que seguirán existiendo.</p>
+<p>En 2025, un equipo de investigadores de la Organización Internacional del Trabajo (OIT) y del instituto polaco NASK publicó <a href="https://doi.org/10.54394/HETP0387"><em>Generative AI and Jobs: A Refined Global Index of Occupational Exposure</em></a>, una revisión de las estimaciones globales de exposición laboral a la inteligencia artificial generativa. <a class="essay-citation" id="cite-11" href="#ref-11" aria-label="Referencia 11">[11]</a></p>
+<p>El informe situaba aproximadamente una cuarta parte del empleo mundial en ocupaciones con algún grado de exposición potencial a esta tecnología. El 3,3 % correspondía a la categoría de máxima exposición. Estas estimaciones no representan un pronóstico de pérdidas de empleo. Los autores consideraban que la transformación de los puestos de trabajo era un resultado más probable que su sustitución completa.</p>
+<p>Esta transformación puede adoptar formas muy diferentes.</p>
+<p>Podemos desarrollar sistemas que permitan a los profesionales resolver problemas más complejos, acceder a nuevos conocimientos y disponer de más tiempo para ejercer aquellas competencias que aportan mayor valor.</p>
+<p>También podemos desarrollar sistemas orientados a reducir la necesidad de que quienes ejecutan una actividad comprendan los problemas que están resolviendo.</p>
+<p>Desde el diseño de experiencia de usuario, estas dos orientaciones pueden traducirse en decisiones concretas.</p>
+<p>Un asistente de programación, una herramienta educativa o un sistema de apoyo a la toma de decisiones pueden ofrecer una respuesta directa o acompañar al usuario durante el proceso de análisis, contraste y elección de una solución.</p>
+<p>Estas diferencias no implican que debamos convertir todas las interacciones con la inteligencia artificial en experiencias formativas. Un profesional experimentado puede no necesitar una explicación cada vez que automatiza una tarea que conoce bien. Un estudiante, por el contrario, puede beneficiarse de una asistencia que le permita avanzar sin proporcionarle de inmediato una respuesta completa.</p>
+<div class="essay-table-wrap" role="region" aria-label="Dos orientaciones de la asistencia mediante IA" tabindex="0"><table class="essay-comparison" aria-label="Dos orientaciones de la asistencia mediante IA">
+<thead>
+<tr class="header">
+<th scope="col">Ayuda orientada a la ejecución</th>
+<th scope="col">Ayuda orientada al aprendizaje y la autonomía</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proporcionar una solución.</td>
+<td>Facilitar la comprensión y comprobación de la solución.</td>
+</tr>
+<tr>
+<td>Corregir un error.</td>
+<td>Ayudar a investigar su causa.</td>
+</tr>
+<tr>
+<td>Elegir una alternativa.</td>
+<td>Mostrar alternativas y sus limitaciones.</td>
+</tr>
+<tr>
+<td>Reducir la intervención humana.</td>
+<td>Facilitar la evaluación, el cuestionamiento y la intervención.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Ambos enfoques pueden convivir en un mismo sistema. Desde la experiencia de usuario, el reto consiste en identificar qué ayuda necesita una persona en cada situación y diseñar mecanismos que le permitan conservar el control sobre la actividad. Una explicación generada por la propia máquina tampoco garantiza que la solución sea correcta: cuando sea necesario, el diseño debe facilitar la comprobación mediante fuentes, pruebas u otros procedimientos de evaluación.</p>
+<p>Por eso conviene considerar cuándo la rapidez constituye el objetivo principal y cuándo la adquisición o conservación del conocimiento forma parte del resultado que queremos obtener.</p>
+<p>Diseñar una interacción que permita resolver un problema no es necesariamente lo mismo que diseñar una interacción que permita aprender a resolverlo.</p>
+<p>La decisión sobre qué tipo de colaboración deseamos establecer con las máquinas inteligentes es también una decisión de diseño.</p>
+<figure class="essay-infographic" id="infografia-06">
+<a href="12-infografia-06-dos-maneras-de-disenar-la-asistencia.webp" aria-label="Abrir la infografía Dos maneras de diseñar la asistencia a tamaño original"><img src="12-infografia-06-dos-maneras-de-disenar-la-asistencia.webp" width="1100" height="1320" alt="Comparación de la asistencia orientada a la ejecución y la orientada al aprendizaje y la autonomía en cuatro situaciones. Descripción textual disponible debajo." loading="lazy" decoding="async"></a>
+<figcaption>Dos maneras de diseñar la asistencia<span class="essay-image-credit">Elaboración propia. Propuesta de diseño de experiencia de usuario.</span></figcaption>
+<details><summary>Descripción textual de la infografía</summary><p>Dos enfoques que pueden convivir en un mismo sistema de IA:</p><ul><li><strong>Ante un problema:</strong> proporcionar una solución, o facilitar su comprensión y comprobación.</li><li><strong>Ante un error:</strong> corregirlo, o ayudar a investigar su causa.</li><li><strong>Ante una decisión:</strong> elegir una alternativa, o mostrar alternativas y sus limitaciones.</li><li><strong>Durante la ejecución:</strong> reducir la intervención humana, o facilitar la evaluación, el cuestionamiento y la intervención.</li></ul><p>Diseñar para resolver no es lo mismo que diseñar para aprender a resolver. La elección depende del contexto, del usuario y del objetivo de la actividad.</p></details>
+</figure><h2 id="conclusión">Conclusión</h2>
+<p>Durante siglos, los seres humanos hemos desarrollado herramientas para reducir el esfuerzo necesario en una gran variedad de actividades.</p>
+<p>La inteligencia artificial amplía las posibilidades de delegar tareas relacionadas con la elaboración de soluciones, la interpretación de información y la toma de decisiones.</p>
+<p>Esta capacidad puede representar uno de los grandes avances tecnológicos de nuestra historia. Puede liberarnos de tareas repetitivas, ampliar nuestras posibilidades de aprendizaje y permitirnos abordar problemas que antes se encontraban fuera del alcance de nuestras competencias.</p>
+<p>Sin embargo, también nos obliga a reconsiderar qué papel queremos conservar dentro de los procesos que estamos automatizando.</p>
+<p>No parece razonable medir el dominio de un oficio por la cantidad de trabajo que una persona realiza sin ayuda tecnológica. Los profesionales siempre han utilizado herramientas, conocimientos proporcionados por otros y procedimientos desarrollados por generaciones anteriores.</p>
+<p>La autonomía profesional no consiste en ser capaz de realizar todas las tareas sin ayuda. Consiste en conservar el conocimiento y el margen de decisión necesarios para dirigir nuestra actividad, cuestionar las soluciones que nos proporcionan las herramientas e intervenir cuando estas no ofrecen los resultados esperados.</p>
+<p>El riesgo no consiste en que las máquinas puedan hacer aquello que antes hacíamos nosotros.</p>
+<p>Consiste en que la posibilidad de delegarlo nos lleve a considerar innecesario el conocimiento que nos permitiría seguir ejerciendo el control sobre esas actividades.</p>
+<p>Quizá una de las grandes cuestiones de nuestro tiempo no sea determinar qué trabajos realizarán las máquinas y cuáles continuaremos realizando los humanos, sino decidir cómo vamos a distribuir entre ambos las funciones de concebir, decidir y ejecutar.</p>
+<p>Porque, si durante siglos hemos construido máquinas para que trabajen para nosotros, debemos preguntarnos en qué momento podríamos comenzar a trabajar nosotros para ellas.</p>
+<div class="essay-signoff"><p>Diciembre de 2026.</p><p><em>Este artículo forma parte de la colección Humanos en tiempos de máquinas pensantes, nacida de una conversación entre una diseñadora de interfaces y una inteligencia artificial. Su elaboración ha sido un ejercicio de co-creación con ChatGPT.</em></p></div></div>
+<section class="essay-references" aria-labelledby="references-title"><h2 id="references-title">Bibliografía y referencias</h2>
+<h3>División del trabajo y transformación de los oficios</h3>
+<ol start="1">
+<li id="ref-1">Taylor, F. W. (1911). <em>The Principles of Scientific Management</em>. Harper &amp; Brothers. <a href="https://www.gutenberg.org/ebooks/6435">Consultar texto íntegro en Project Gutenberg</a>. <a class="ref-return" href="#cite-1" aria-label="Volver a la llamada de la referencia 1">↩</a></li>
+<li id="ref-2">Braverman, H. (1974). <em>Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century</em>. Monthly Review Press. <a href="https://monthlyreview.org/9780853459408/">Consultar edición de 1998</a>. <a class="ref-return" href="#cite-2" aria-label="Volver a la llamada de la referencia 2">↩</a></li>
+<li id="ref-3">Autor, D. H. (2015). Why are there still so many jobs? The history and future of workplace automation. <em>Journal of Economic Perspectives, 29</em>(3), 3–30. <a href="https://doi.org/10.1257/jep.29.3.3">DOI: 10.1257/jep.29.3.3</a>. <a class="ref-return" href="#cite-3" aria-label="Volver a la llamada de la referencia 3">↩</a></li>
+<li id="ref-4">Acemoglu, D., &amp; Restrepo, P. (2019). Automation and new tasks: How technology displaces and reinstates labor. <em>Journal of Economic Perspectives, 33</em>(2), 3–30. <a href="https://doi.org/10.1257/jep.33.2.3">DOI: 10.1257/jep.33.2.3</a>. <a class="ref-return" href="#cite-4" aria-label="Volver a la llamada de la referencia 4">↩</a></li>
+</ol>
+<h3>Conocimiento y aprendizaje profesional</h3>
+<ol start="5">
+<li id="ref-5">Polanyi, M. (1966). <em>The Tacit Dimension</em>. Doubleday. <a href="https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368">Consultar edición de University of Chicago Press</a>. <a class="ref-return" href="#cite-5" aria-label="Volver a la llamada de la referencia 5">↩</a></li>
+<li id="ref-6">Lave, J., &amp; Wenger, E. (1991). <em>Situated Learning: Legitimate Peripheral Participation</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511815355">DOI: 10.1017/CBO9780511815355</a>. <a class="ref-return" href="#cite-6" aria-label="Volver a la llamada de la referencia 6">↩</a></li>
+</ol>
+<h3>Inteligencia artificial y adquisición de competencias</h3>
+<ol start="7">
+<li id="ref-7">Shen, J. H., &amp; Tamkin, A. (2026). <em>How AI impacts skill formation</em>. Prepublicación, arXiv:2601.20245v3, versión revisada el 23 de noviembre de 2026. <a href="https://arxiv.org/abs/2601.20245v3">Consultar estudio</a>. <a class="ref-return" href="#cite-7" aria-label="Volver a la llamada de la referencia 7">↩</a></li>
+<li id="ref-8">Kazemitabaar, M., Chow, J., Ma, C. K. T., Ericson, B. J., Weintrop, D., &amp; Grossman, T. (2023). Studying the effect of AI code generators on supporting novice learners in introductory programming. <em>Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems</em>, 1–23. <a href="https://doi.org/10.1145/3544548.3580919">DOI: 10.1145/3544548.3580919</a>. <a class="ref-return" href="#cite-8" aria-label="Volver a la llamada de la referencia 8">↩</a></li>
+<li id="ref-9">Brynjolfsson, E., Li, D., &amp; Raymond, L. (2025). Generative AI at work. <em>The Quarterly Journal of Economics, 140</em>(2), 889–942. <a href="https://doi.org/10.1093/qje/qjae044">DOI: 10.1093/qje/qjae044</a>. <a class="ref-return" href="#cite-9" aria-label="Volver a la llamada de la referencia 9">↩</a></li>
+</ol>
+<h3>Inteligencia artificial y mercado laboral</h3>
+<ol start="10">
+<li id="ref-10">Brynjolfsson, E., Chandar, B., &amp; Chen, R. (2026). <em>Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence</em>. Stanford Digital Economy Lab. Documento de trabajo publicado en 2025 y revisado el 12 de agosto de 2026. <a href="https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/">Consultar investigación</a>. <a class="ref-return" href="#cite-10" aria-label="Volver a la llamada de la referencia 10">↩</a></li>
+<li id="ref-11">Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., &amp; Troszyński, M. (2025). <em>Generative AI and jobs: A refined global index of occupational exposure</em>. ILO Working Paper 140. International Labour Organization. <a href="https://doi.org/10.54394/HETP0387">DOI: 10.54394/HETP0387</a>. <a class="ref-return" href="#cite-11" aria-label="Volver a la llamada de la referencia 11">↩</a></li>
+</ol>
+</section>
+<nav class="essay-end" aria-label="Navegación del artículo"><a href="index.html#articles">← Volver al portfolio</a><a href="11-delegar-lo-que-no-comprendemos.html">← 11. Delegar lo que no comprendemos</a><span>Humanos en tiempos de máquinas pensantes · 12</span></nav>
+  </article>
+</main>
+<footer id="footer" class="site-footer"><div class="footer-inner"><div class="footer-left"><p>Un día eres joven y al siguiente guardas cajas vacías “por si acaso”.</p></div><div class="footer-socials"><a href="https://www.linkedin.com/in/josefinavalls/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a></div></div></footer>
+<script>
+// Interacciones autónomas de la maqueta; no se ha recibido app.js.
+const root=document.documentElement, themeButton=document.getElementById('articleTheme');
+const moon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>';
+const sun='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>';
+function theme(dark){root.dataset.theme=dark?'dark':'light';themeButton.innerHTML=dark?sun:moon;themeButton.setAttribute('aria-pressed',String(dark));}
+let initial=false;try{initial=localStorage.getItem('article-preview-theme')==='dark';}catch{}theme(initial);
+themeButton.addEventListener('click',()=>{const dark=root.dataset.theme!=='dark';theme(dark);try{localStorage.setItem('article-preview-theme',dark?'dark':'light');}catch{}});
+const menu=document.getElementById('mobileMenu'),toggle=document.getElementById('menuToggle');
+function setMenu(open){menu.hidden=!open;menu.classList.toggle('open',open);toggle.classList.toggle('active',open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu');document.getElementById('main').inert=open;document.getElementById('footer').inert=open;document.body.style.overflow=open?'hidden':'';if(open){menu.querySelector('a').focus();}}
+toggle.addEventListener('click',()=>{const open=menu.hidden;setMenu(open);if(!open)toggle.focus();});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){setMenu(false);toggle.focus();}});
+window.matchMedia('(min-width:821px)').addEventListener('change',e=>{if(e.matches&&!menu.hidden)setMenu(false);});
+</script>
+</body>
+</html>
